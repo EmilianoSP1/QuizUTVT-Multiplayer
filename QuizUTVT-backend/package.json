@@ -1,0 +1,19 @@
+{
+  "name": "quizutvt-backend",
+  "version": "1.0.0",
+  "description": "API REST + Socket.IO para QuizUTVT (preguntas, duelo 1v1 en tiempo real, puntuaciones)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test:duel": "node src/testClient.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.7.5"
+  }
+}
